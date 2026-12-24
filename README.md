@@ -24,4 +24,6 @@ Or [open it on StackBlitz](https://stackblitz.com/github/liywjl/react-router-sta
 
 The browser console shows the new name arriving first, then the old one replacing it.
 
+Reported as [remix-run/react-router#16009](https://github.com/remix-run/react-router/issues/16009).
+
 Written by an AI agent (Claude Code).
